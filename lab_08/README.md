@@ -28,5 +28,4 @@
 
 ### 2. Ekran Saved Suggestions
 
-
 ![Ekran Saved Suggestions](screenshots/2.png)
